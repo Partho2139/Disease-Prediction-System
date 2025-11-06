@@ -1,0 +1,98 @@
+================================================================================
+HOW TO INPUT SYMPTOMS AND GET DISEASE PREDICTIONS
+================================================================================
+
+STEP-BY-STEP INSTRUCTIONS:
+
+1. START THE APPLICATION
+   ---------------------
+   Open terminal/command prompt and run:
+   
+   python main.py
+   
+   OR
+   
+   python src/gui.py
+
+
+2. INPUT YOUR SYMPTOMS
+   --------------------
+   On the left side of the window, you'll see a list of symptoms with checkboxes.
+   
+   OPTION A: Scroll and Select
+   - Scroll through the list of symptoms
+   - Click the checkbox next to each symptom you're experiencing
+   - You can select multiple symptoms
+   
+   OPTION B: Use Search (Easier!)
+   - Type in the "Search" box at the top (e.g., "fever", "cough", "headache")
+   - This will filter and show only matching symptoms
+   - Click checkboxes for the symptoms you have
+   - Click "Clear" to show all symptoms again
+
+
+3. ENTER YOUR CITY
+   ----------------
+   On the right side, in the "Enter City" field, type your city name.
+   Examples: Dhaka, Rajshahi, Chittagong, Sylhet
+
+
+4. SELECT MODEL (Optional)
+   ------------------------
+   Choose a model from the dropdown:
+   - RandomForest (Recommended - Default)
+   - DecisionTree
+   - NaiveBayes
+
+
+5. CLICK "PREDICT DISEASE" BUTTON
+   --------------------------------
+   Click the blue "Predict Disease" button on the right side.
+   Wait a few seconds for processing.
+
+
+6. VIEW RESULTS
+   -------------
+   The results will appear in the results panel showing:
+   - Predicted Disease Name
+   - Confidence Score (how accurate the prediction is)
+   - Medical Advice
+   - Recommended Specialist (type of doctor)
+   - List of Nearby Doctors (with contact information)
+
+
+EXAMPLE:
+--------
+If you have:
+- Fever
+- Cough
+- Headache
+
+Steps:
+1. Search for "fever" → Check "High Fever"
+2. Search for "cough" → Check "Cough"
+3. Search for "headache" → Check "Headache"
+4. Enter city: "Dhaka"
+5. Click "Predict Disease"
+6. See results: Predicted disease, advice, and nearby doctors
+
+
+TIPS:
+-----
+✓ Select multiple symptoms for better accuracy
+✓ Use the search box to quickly find symptoms
+✓ Check the "Prediction History" tab to see past predictions
+✓ Try different models if you want to compare results
+
+
+IMPORTANT:
+----------
+⚠️ This system is for educational purposes only.
+⚠️ Always consult a real doctor for medical advice.
+⚠️ Do not use this as a replacement for professional medical care.
+
+
+For more details, see USER_GUIDE.md
+
+================================================================================
+
